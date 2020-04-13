@@ -20,6 +20,6 @@ http://dia-installer.de/shapes/UML/index.html.es (Enlaces a un sitio externo)
 
 ### 6. 
 
-![](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-sofi-jo/blob/master/dia/captura%202.png)
+![](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-sofi-jo/blob/master/dia/captura%203.png)
 
 ## Funciones avanzadas el uso del Software DIA-UML
